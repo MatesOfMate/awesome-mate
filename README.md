@@ -123,6 +123,7 @@ Community-built Symfony Mate extensions that add framework-specific, CMS-specifi
 ### Libraries
 
 - [ineersa/database-extension](https://packagist.org/packages/ineersa/database-extension) - Database extension for Symfony Mate with tools and resources for database workflows
+- [locastic/api-platform-translation-bundle](https://github.com/Locastic/ApiPlatformTranslationBundle) - Skills for API Platform entity translations: translatable resources, filters, writes, DTOs
 - [symfony/ai-monolog-mate-extension](https://packagist.org/packages/symfony/ai-monolog-mate-extension) - Official Monolog logging integration for log analysis and debugging
 
 <!-- Want to add your library extension? Examples we'd love to see:
