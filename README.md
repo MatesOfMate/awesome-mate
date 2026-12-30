@@ -42,7 +42,7 @@ vendor/bin/mate tools:list
 vendor/bin/mate tools:call phpunit-run --mode=summary
 ```
 
-Extension discovery is handled automatically after Composer install and update. `mate init` and `mate discover` write the agent instructions (`AGENTS.md`, `mate/AGENT_INSTRUCTIONS.md`) that tell your coding agent which tools exist and when to use them.
+Extension discovery is handled automatically after Composer install and update. `mate init` and `mate discover` maintain a managed block in `AGENTS.md` and install the skills that tell your coding agent when to use which tool.
 
 ---
 
